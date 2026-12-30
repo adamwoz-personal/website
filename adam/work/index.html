@@ -41,16 +41,17 @@
     </section>
     <section class="card work-section" id="agentic-ai">
       <h2>Agentic AI and local LLM systems</h2>
-      <p><a href="https://github.com/adamwoz-personal/homeai" rel="noopener noreferrer">HomeAI</a> is a fully local, privacy-preserving voice agent I designed and built: about 21,000 lines of Python across 30+ modules, with 35 test modules and no cloud dependency in the core path. A self-hosted LLM (Qwen3-Coder-30B on Ollama/llama.cpp) sits inside one interruptible, barge-in conversational loop with whisper.cpp speech recognition, Piper synthesis, openWakeWord detection, and speaker recognition from voice embeddings. An MCP (JSON-RPC) tool server gives the agent weather, web research, and home-automation tools over separate CLI and HTTP transports with distinct risk profiles.</p>
+      <p><a href="https://github.com/adamwoz-personal/homeai" rel="noopener noreferrer">HomeAI</a> is a fully local, privacy-preserving voice agent I designed and built: about 29,000 lines of Python with 2,400+ unit tests and ~1,400 mutation tests, and no cloud dependency in the core path. A self-hosted LLM (Qwen3.6 / Qwen3.5 on Ollama/llama.cpp) sits inside one interruptible, barge-in conversational loop with whisper.cpp speech recognition, Piper synthesis, openWakeWord detection, and speaker recognition from voice embeddings. An MCP (JSON-RPC) tool server gives the agent weather, web research, and home-automation tools over separate CLI and HTTP transports with distinct risk profiles.</p>
       <p>The part I care most about is measurement. I wrote a reproducible benchmark suite — time-to-first-token, tokens per second, KV-cache configurations, model comparisons — and used it to raise local generation from ~25 to 131 tokens/sec by reallocating GPU memory and quantizing the KV cache. I also wrote an evidence-based model-routing guide that quantifies the local model's real failure modes (tool-iteration ceilings, malformed tool calls, context poisoning) and routes work between local and frontier models by measured capability rather than assumption. A safety and privacy layer validates utterances, sanitizes responses before they are spoken, and keeps memory bounded and self-expiring.</p>
+      <p><a href="https://github.com/adamwoz-personal" rel="noopener noreferrer">LalaClean</a> is the second production app: an operations app for a vacation-rental cleaning business (Flutter, Firebase, Cloud Functions in TypeScript, an owner-only assistant on AWS Lambda and Amazon Bedrock under least-privilege IAM). It went from first commit to v2 in four weeks and 106 builds to Google Play testing, with 3,500+ tests and about 6,200 mutation tests gated before every commit. It is private, so the repo is not public.</p>
       <p>The same habits show up elsewhere: an AI-powered regional mobile threat-assessment portal at Zimperium, and the <a href="/adam/chat/">“Ask the site”</a> assistant here, which answers questions grounded in a curated corpus of my own work.</p>
     </section>
 
     <section class="card work-section" id="reputation">
       <h2>IP and domain reputation at internet scale</h2>
       <p>At Intel and McAfee I owned the data pipelines, classifiers, and threat-hunting practice behind global IP and domain reputation feeds. In steady state that meant ~30 million IP blocks and ~200,000 domain blocks published every year, feeding firewalls, email gateways, and endpoint products worldwide. Those numbers didn't come from passively ingesting third-party lists — they came from active threat hunting: pivoting on telemetry signals, chasing infrastructure across protocols, and building the classifiers that turned each hunt into durable, published protection. The engineering challenge was less about volume and more about signal quality: making sure the blocks we published were correct enough that customer help desks did not drown in false-positive tickets.</p>
-      <p>A big part of the work was replacing external reputation feeds with internally generated intelligence, which cut third-party data costs while giving us more control over precision and coverage. Patent US 11,743,276 grew out of this line of work: combining cross-protocol signals into a single reputation score that is more robust to any one channel being poisoned.</p>
-      <p class="meta">Related patents: <a href="/adam/patents/#US11743276B2">US11743276B2</a></p>
+      <p>A big part of the work was replacing external reputation feeds with internally generated intelligence, which cut third-party data costs while giving us more control over precision and coverage. Patents US 11,070,572 and its continuation US 11,743,276 grew out of this line of work: combining cross-protocol signals into a single reputation score that is more robust to any one channel being poisoned.</p>
+      <p class="meta">Related patents: <a href="/adam/patents/#US11070572B2">US11070572B2</a> &middot; <a href="/adam/patents/#US11743276B2">US11743276B2</a></p>
     </section>
 
     <section class="card work-section" id="botnets">
@@ -63,6 +64,7 @@
       <h2>Machine-learning classifiers for malicious traffic</h2>
       <p>Building ML classifiers that hold up in production security is a different discipline from building them in a notebook. Attackers actively adapt to your model; feature drift is adversarial, not just statistical. I spent years doing feature engineering for messaging, connection, and domain classifiers — and, importantly, building the internal tooling that let researchers iterate on those features quickly against fresh telemetry.</p>
       <p>Patent US 11,689,550 covers one line of that work: analyzing malicious network traffic in a way that generalizes across attack families rather than overfitting to any single campaign. The internal research portal I built at McAfee — unifying disparate data sources behind one query interface — is what made that kind of iteration practical for the team.</p>
+      <p>The same research line produced two peer-reviewed papers with the McAfee team: <a href="https://doi.org/10.1109/SSCI44817.2019.9003003" rel="noopener noreferrer">Detect Malicious IP Addresses using Cross-Protocol Analysis</a> (IEEE Symposium Series on Computational Intelligence, 2019) and <a href="https://doi.org/10.1007/s40747-022-00838-y" rel="noopener noreferrer">Graph neural networks and cross-protocol analysis for detecting malicious IP addresses</a> (Complex &amp; Intelligent Systems, 2023).</p>
       <p class="meta">Related patents: <a href="/adam/patents/#US11689550B2">US11689550B2</a></p>
     </section>
 
@@ -93,7 +95,7 @@
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>Generated 2026-10-20 17:22 UTC &middot; Static HTML only.</p>
+      <p>Generated 2026-12-30 20:26 UTC &middot; Static HTML only.</p>
     </div>
   </footer>
 </body>

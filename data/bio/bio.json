@@ -6,7 +6,7 @@
       "I build AI and machine-learning systems end to end: agentic LLM pipelines, classical classifiers that have to hold up in production, and the data platforms that feed both. Over 20+ years I designed or implemented 50+ production classifiers and owned a portfolio of roughly 200 for McAfee/Intel Global Threat Intelligence. Most of my hands-on time now goes to modern GenAI — self-hosted LLMs, agentic tool-calling, MCP servers, RAG, and the benchmark harnesses that show whether any of it actually works.",
       "Most recently I was Principal Data Architect at Zimperium, where I led the Data, Edge, and Application Analysis engineering organizations and directed the pipelines feeding mobile threat-detection models — from raw device and app telemetry through feature extraction to classifier output and customer-facing verdicts. I also built an AI-powered regional mobile threat-assessment portal there. Before Zimperium I spent eighteen years at a single team that was acquired four times — CipherTrust to Secure Computing to McAfee to Intel and back out to McAfee — and was promoted from L3 Support through Principal Engineer, Data Architect, and Research Architect along the way.",
       "I work from evidence: reproducible benchmarks, held-out evaluation, and measured routing decisions instead of vendor claims. Security taught me that habit — a classifier that is confidently wrong buries a customer help desk in false-positive tickets. I've also spent a lot of time explaining what the data says: hundreds of press interviews, keynotes and training courses, a principal-engineering committee chair, and service as an FBI escalation contact.",
-      "I hold two U.S. patents on machine-learning techniques for network-security telemetry and I'm a Georgia Tech CS graduate. I live in Lilburn, GA."
+      "I hold three U.S. patents on machine-learning techniques for network-security telemetry and I'm a Georgia Tech CS graduate. I live in Lilburn, GA."
     ],
     "career_arc": {
       "heading": "Eighteen years, one team, five nameplates",
@@ -39,13 +39,14 @@
           "note": "spun back out, 2017"
         }
       ],
-      "footnote": "Two U.S. patents, the 7-year PR steering-team seat, the FBI escalation contact role, the M3AAWG contributions, and most of the press coverage all came out of this stretch. Zimperium (2021–2026) is where I moved into org leadership and mobile threat intelligence."
+      "footnote": "Three U.S. patents, the 7-year PR steering-team seat, the FBI escalation contact role, the M3AAWG contributions, and most of the press coverage all came out of this stretch. Zimperium (2021–2026) is where I moved into org leadership and mobile threat intelligence."
     },
     "highlights": [
-      "Built HomeAI, a fully local agentic voice assistant (~21K lines of Python, 35 test modules): self-hosted Qwen3-Coder-30B, an MCP tool server, whisper.cpp and Piper speech, and a benchmark suite that took local generation from ~25 to 131 tokens/sec.",
+      "Built HomeAI, a fully local agentic voice assistant (~29K lines of Python, 2,400+ unit tests, ~1,400 mutation tests): self-hosted Qwen models on llama.cpp / Ollama, an MCP tool server, whisper.cpp and Piper speech, an Android companion over a Noise NK end-to-end encrypted channel, and a benchmark suite that took local generation from ~25 to 131 tokens/sec.",
       "Designed or implemented 50+ production classifiers and owned the quality of ~200 for McAfee/Intel Global Threat Intelligence — feature selection, training-data curation, tuning, and false-positive control.",
       "Steady climb over 25+ years in the security ecosystem: from L3 Support through Principal Engineer, Data Architect, and Research Architect, to Principal Data Architect.",
-      "Two granted U.S. patents on network-security machine learning (see /adam/patents/).",
+      "Three granted U.S. patents on network-security machine learning, in two families (see /adam/patents/).",
+      "Co-author of two peer-reviewed papers on cross-protocol IP reputation (IEEE SSCI 2019; Complex & Intelligent Systems, 2023); credited author on McAfee Labs Threats Reports and Threats Predictions and co-author of the monthly McAfee Spam Report (2009–2010).",
       "Leadership and management have been a constant — from organizing cross-team working groups as an L3 support engineer, through Principal Engineer at McAfee, to running the Data, Edge, and Application Analysis engineering organizations at Zimperium and chairing its Principal Engineering Committee.",
       "Personally responsible for ~30M IP and ~200K domain reputation blocks per year at Intel/McAfee, driven by dedicated threat-hunting rather than passive feeds.",
       "7 years on the McAfee Public Relations steering team; hundreds of press placements across blogs, threat reports, magazine interviews, podcasts, and TV.",
@@ -62,8 +63,9 @@
         "id": "agentic-ai",
         "heading": "Agentic AI and local LLM systems",
         "body": [
-          "<a href=\"https://github.com/adamwoz-personal/homeai\" rel=\"noopener noreferrer\">HomeAI</a> is a fully local, privacy-preserving voice agent I designed and built: about 21,000 lines of Python across 30+ modules, with 35 test modules and no cloud dependency in the core path. A self-hosted LLM (Qwen3-Coder-30B on Ollama/llama.cpp) sits inside one interruptible, barge-in conversational loop with whisper.cpp speech recognition, Piper synthesis, openWakeWord detection, and speaker recognition from voice embeddings. An MCP (JSON-RPC) tool server gives the agent weather, web research, and home-automation tools over separate CLI and HTTP transports with distinct risk profiles.",
+          "<a href=\"https://github.com/adamwoz-personal/homeai\" rel=\"noopener noreferrer\">HomeAI</a> is a fully local, privacy-preserving voice agent I designed and built: about 29,000 lines of Python with 2,400+ unit tests and ~1,400 mutation tests, and no cloud dependency in the core path. A self-hosted LLM (Qwen3.6 / Qwen3.5 on Ollama/llama.cpp) sits inside one interruptible, barge-in conversational loop with whisper.cpp speech recognition, Piper synthesis, openWakeWord detection, and speaker recognition from voice embeddings. An MCP (JSON-RPC) tool server gives the agent weather, web research, and home-automation tools over separate CLI and HTTP transports with distinct risk profiles.",
           "The part I care most about is measurement. I wrote a reproducible benchmark suite — time-to-first-token, tokens per second, KV-cache configurations, model comparisons — and used it to raise local generation from ~25 to 131 tokens/sec by reallocating GPU memory and quantizing the KV cache. I also wrote an evidence-based model-routing guide that quantifies the local model's real failure modes (tool-iteration ceilings, malformed tool calls, context poisoning) and routes work between local and frontier models by measured capability rather than assumption. A safety and privacy layer validates utterances, sanitizes responses before they are spoken, and keeps memory bounded and self-expiring.",
+          "<a href=\"https://github.com/adamwoz-personal\" rel=\"noopener noreferrer\">LalaClean</a> is the second production app: an operations app for a vacation-rental cleaning business (Flutter, Firebase, Cloud Functions in TypeScript, an owner-only assistant on AWS Lambda and Amazon Bedrock under least-privilege IAM). It went from first commit to v2 in four weeks and 106 builds to Google Play testing, with 3,500+ tests and about 6,200 mutation tests gated before every commit. It is private, so the repo is not public.",
           "The same habits show up elsewhere: an AI-powered regional mobile threat-assessment portal at Zimperium, and the <a href=\"/adam/chat/\">“Ask the site”</a> assistant here, which answers questions grounded in a curated corpus of my own work."
         ],
         "press_terms": []
@@ -73,9 +75,10 @@
         "heading": "IP and domain reputation at internet scale",
         "body": [
           "At Intel and McAfee I owned the data pipelines, classifiers, and threat-hunting practice behind global IP and domain reputation feeds. In steady state that meant ~30 million IP blocks and ~200,000 domain blocks published every year, feeding firewalls, email gateways, and endpoint products worldwide. Those numbers didn't come from passively ingesting third-party lists — they came from active threat hunting: pivoting on telemetry signals, chasing infrastructure across protocols, and building the classifiers that turned each hunt into durable, published protection. The engineering challenge was less about volume and more about signal quality: making sure the blocks we published were correct enough that customer help desks did not drown in false-positive tickets.",
-          "A big part of the work was replacing external reputation feeds with internally generated intelligence, which cut third-party data costs while giving us more control over precision and coverage. Patent US 11,743,276 grew out of this line of work: combining cross-protocol signals into a single reputation score that is more robust to any one channel being poisoned."
+          "A big part of the work was replacing external reputation feeds with internally generated intelligence, which cut third-party data costs while giving us more control over precision and coverage. Patents US 11,070,572 and its continuation US 11,743,276 grew out of this line of work: combining cross-protocol signals into a single reputation score that is more robust to any one channel being poisoned."
         ],
         "patent_refs": [
+          "US11070572B2",
           "US11743276B2"
         ],
         "press_terms": [
@@ -106,7 +109,8 @@
         "heading": "Machine-learning classifiers for malicious traffic",
         "body": [
           "Building ML classifiers that hold up in production security is a different discipline from building them in a notebook. Attackers actively adapt to your model; feature drift is adversarial, not just statistical. I spent years doing feature engineering for messaging, connection, and domain classifiers — and, importantly, building the internal tooling that let researchers iterate on those features quickly against fresh telemetry.",
-          "Patent US 11,689,550 covers one line of that work: analyzing malicious network traffic in a way that generalizes across attack families rather than overfitting to any single campaign. The internal research portal I built at McAfee — unifying disparate data sources behind one query interface — is what made that kind of iteration practical for the team."
+          "Patent US 11,689,550 covers one line of that work: analyzing malicious network traffic in a way that generalizes across attack families rather than overfitting to any single campaign. The internal research portal I built at McAfee — unifying disparate data sources behind one query interface — is what made that kind of iteration practical for the team.",
+          "The same research line produced two peer-reviewed papers with the McAfee team: <a href=\"https://doi.org/10.1109/SSCI44817.2019.9003003\" rel=\"noopener noreferrer\">Detect Malicious IP Addresses using Cross-Protocol Analysis</a> (IEEE Symposium Series on Computational Intelligence, 2019) and <a href=\"https://doi.org/10.1007/s40747-022-00838-y\" rel=\"noopener noreferrer\">Graph neural networks and cross-protocol analysis for detecting malicious IP addresses</a> (Complex &amp; Intelligent Systems, 2023)."
         ],
         "patent_refs": [
           "US11689550B2"
@@ -203,22 +207,29 @@
     "lead": "A partial record of the conferences, courses, and communities I've contributed to over the years.",
     "sections": [
       {
-        "heading": "M3AAWG — Messaging, Mobile, Malware Anti-Abuse Working Group",
+        "heading": "M3AAWG — Messaging, Malware and Mobile Anti-Abuse Working Group",
         "body": [
-          "M3AAWG is the venue I've contributed to most consistently. Over multiple sessions I've presented on email-related threat intelligence, telemetry design, and how to combine third-party data with in-house feeds so that machine-learning classifiers and reputation systems make the most of every signal. I've also served on the M3AAWG GDPR working group.",
+          "M3AAWG is the venue I've contributed to most consistently, starting with my first meeting in 2008. Over multiple sessions, mostly at the San Francisco general meetings, I've presented on email-related threat intelligence, telemetry design, and how to combine third-party data with in-house feeds so that machine-learning classifiers and reputation systems make the most of every signal. I've sat on numerous M3AAWG panels, most recently at the 65th General Meeting in Charlotte, North Carolina, in October 2025. I've also served on the M3AAWG GDPR working group.",
           "The M3AAWG audience is other practitioners &mdash; ISPs, mailbox providers, security vendors, and law enforcement liaisons &mdash; which makes it a good forum for technical detail rather than product talks."
         ]
       },
       {
         "heading": "NCFTA — National Cyber-Forensics and Training Alliance",
         "body": [
-          "The NCFTA is the teaching and industry-outreach arm affiliated with the FBI's cyber research work. I've given multiple presentations at NCFTA-adjacent security conferences on threat-intelligence topics."
+          "The NCFTA is the teaching and industry-outreach arm affiliated with the FBI's cyber research work. I've given multiple presentations on threat-intelligence topics at NCFTA-sponsored conferences, including the CAN-SPAM / Disruption events."
         ]
       },
       {
-        "heading": "Texas ISF — Information Security Forum",
+        "heading": "Texas Information Security Forum (Texas DIR)",
         "body": [
-          "Most recently I presented on mobile threat intelligence at the Texas ISF, covering how on-device telemetry can be turned into actionable protection for enterprise mobility programs."
+          "In April 2024 I presented at the Texas Department of Information Resources' Information Security Forum in Austin, in a breakout session with Frosty Walker of ATX Cybersecurity Strategies on closing the gaps in mobile security and turning threat mapping into actionable intelligence for enterprise mobility programs."
+        ]
+      },
+      {
+        "heading": "Publications and research reports",
+        "body": [
+          "Two peer-reviewed papers with the McAfee research team: <a href=\"https://doi.org/10.1109/SSCI44817.2019.9003003\" rel=\"noopener noreferrer\">Detect Malicious IP Addresses using Cross-Protocol Analysis</a> (Proc. IEEE Symposium Series on Computational Intelligence, Xiamen, 2019, pp. 664&ndash;672) and <a href=\"https://doi.org/10.1007/s40747-022-00838-y\" rel=\"noopener noreferrer\">Graph neural networks and cross-protocol analysis for detecting malicious IP addresses</a> (Complex &amp; Intelligent Systems 9(4), 2023, pp. 3857&ndash;3869). The patents that came out of the same work are on the <a href=\"/adam/patents/\">patents page</a>.",
+          "At McAfee and Intel Security I was a contributing author to the McAfee Labs Threats Report series (credited on the Q1 2013 and February 2015 editions, among others) and the annual Threats Predictions (credited on the 2014 edition), and co-wrote the monthly McAfee Spam Report in 2009&ndash;2010. Many more contributions went out under the Labs byline rather than mine, which is how threat research usually works."
         ]
       },
       {
@@ -264,8 +275,9 @@
     "headline": "Principal engineer for AI and machine learning — agentic LLM systems, production classifiers, and the data platforms that feed them.",
     "pitch": "I build AI and machine-learning systems end to end and lead the teams that run them. I designed or implemented 50+ production classifiers and owned a portfolio of ~200 for McAfee/Intel Global Threat Intelligence, led the Data, Edge, and Application Analysis engineering organizations at Zimperium, and spend my hands-on time on agentic LLM systems: self-hosted models, MCP tool servers, RAG, and the benchmarks that keep them honest. I hold two U.S. patents on network-security ML. Below is the shortlist. Full detail is one click away.",
     "highlights": [
-      "Built HomeAI (github.com/adamwoz-personal/homeai), a fully local agentic voice assistant: self-hosted Qwen3-Coder-30B, MCP tool server, speech in and out, speaker recognition, and a benchmark suite that raised local generation from ~25 to 131 tokens/sec.",
-      "Designed or implemented 50+ production classifiers and owned ~200 for McAfee/Intel Global Threat Intelligence; two granted U.S. patents on ML for network security (US 11,743,276; US 11,689,550).",
+      "Built HomeAI (github.com/adamwoz-personal/homeai), a fully local agentic voice assistant: self-hosted Qwen models, MCP tool server, speech in and out, speaker recognition, an encrypted Android companion, and a benchmark suite that raised local generation from ~25 to 131 tokens/sec; ~29K lines of Python, 2,400+ unit tests, ~1,400 mutation tests.",
+      "Built LalaClean, an operations app for a vacation-rental cleaning business (Flutter, Firebase, Cloud Functions, Amazon Bedrock assistant): v2 in Google Play testing after 106 builds, with 3,500+ tests and ~6,200 mutation tests gated before every commit.",
+      "Designed or implemented 50+ production classifiers and owned ~200 for McAfee/Intel Global Threat Intelligence; three granted U.S. patents on ML for network security (US 11,743,276; US 11,070,572; US 11,689,550) and two peer-reviewed papers.",
       "Ran the Data, Edge, and Application Analysis engineering organizations at Zimperium (2021–2026), directing the pipelines that fed mobile threat-detection models; chaired the Principal Engineering Committee.",
       "Built an AI-powered regional mobile threat-assessment portal at Zimperium, and the “Ask the site” assistant on this site, grounded in a curated corpus of my own work.",
       "Eighteen years at what became McAfee (CipherTrust → Secure Computing → McAfee → Intel → McAfee, 2003–2021), promoted internally from L3 Support through Research Architect.",
@@ -281,6 +293,10 @@
         "label": "Download resume (PDF)",
         "href": "/adam/resume.pdf",
         "primary": true
+      },
+      {
+        "label": "Download CV (PDF)",
+        "href": "/adam/cv.pdf"
       },
       {
         "label": "Email me",

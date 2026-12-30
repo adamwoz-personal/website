@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-08-08T15:44:50.296013+00:00",
+  "generated_at": "2026-12-30T20:26:41.967918+00:00",
   "source_input": "data/mentions/raw/verified.json",
-  "curated_count": 31,
-  "unabridged_count": 40,
+  "curated_count": 32,
+  "unabridged_count": 41,
   "unverified_count": 1,
   "curated": [
     {
@@ -60,6 +60,18 @@
       ],
       "content_type": "text/html",
       "outlet": "KQED"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/9003003/",
+      "domain": "ieeexplore.ieee.org",
+      "status": 202,
+      "verified": true,
+      "trusted": true,
+      "title": "Detect Malicious IP Addresses using Cross-Protocol Analysis (IEEE SSCI 2019)",
+      "description": "",
+      "match_terms_hit": [],
+      "content_type": "text/html",
+      "outlet": "IEEE Xplore"
     },
     {
       "url": "https://www.technewsworld.com/story/encryption-merits-can-be-exaggerated-78433.html",
@@ -132,16 +144,16 @@
       "outlet": "CRN"
     },
     {
-      "url": "https://ieeexplore.ieee.org/document/9003003/",
-      "domain": "ieeexplore.ieee.org",
-      "status": 202,
+      "url": "https://link.springer.com/article/10.1007/s40747-022-00838-y",
+      "domain": "link.springer.com",
+      "status": 200,
       "verified": true,
       "trusted": true,
-      "title": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (IEEE)",
+      "title": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (Complex & Intelligent Systems, 2023)",
       "description": "",
       "match_terms_hit": [],
       "content_type": "text/html",
-      "outlet": "IEEE Xplore"
+      "outlet": "Springer \u2014 Complex & Intelligent Systems"
     },
     {
       "url": "https://www.tomsguide.com/us/how-to-erase-personal-data,news-18034.html",
@@ -494,6 +506,18 @@
       "outlet": "KQED"
     },
     {
+      "url": "https://ieeexplore.ieee.org/document/9003003/",
+      "domain": "ieeexplore.ieee.org",
+      "status": 202,
+      "verified": true,
+      "trusted": true,
+      "title": "Detect Malicious IP Addresses using Cross-Protocol Analysis (IEEE SSCI 2019)",
+      "description": "",
+      "match_terms_hit": [],
+      "content_type": "text/html",
+      "outlet": "IEEE Xplore"
+    },
+    {
       "url": "https://www.technewsworld.com/story/encryption-merits-can-be-exaggerated-78433.html",
       "domain": "www.technewsworld.com",
       "status": 200,
@@ -564,16 +588,16 @@
       "outlet": "CRN"
     },
     {
-      "url": "https://ieeexplore.ieee.org/document/9003003/",
-      "domain": "ieeexplore.ieee.org",
-      "status": 202,
+      "url": "https://link.springer.com/article/10.1007/s40747-022-00838-y",
+      "domain": "link.springer.com",
+      "status": 200,
       "verified": true,
       "trusted": true,
-      "title": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (IEEE)",
+      "title": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (Complex & Intelligent Systems, 2023)",
       "description": "",
       "match_terms_hit": [],
       "content_type": "text/html",
-      "outlet": "IEEE Xplore"
+      "outlet": "Springer \u2014 Complex & Intelligent Systems"
     },
     {
       "url": "https://www.tomsguide.com/us/how-to-erase-personal-data,news-18034.html",

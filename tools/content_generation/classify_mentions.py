@@ -113,6 +113,7 @@ POPULAR_US_DOMAINS = {
     "www.zdnet.com": "ZDNet",
     "zdnet.com": "ZDNet",
     "xcelevents.swoogo.com": "Texas DIR Info Security Forum",
+    "link.springer.com": "Springer — Complex & Intelligent Systems",
 }
 
 

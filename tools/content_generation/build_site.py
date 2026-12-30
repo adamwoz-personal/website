@@ -141,7 +141,7 @@ def build_landing(patents: list[dict], curated_count: int, unabridged_count: int
       <h1>Adam Wosotowsky</h1>
       <p class="lead">AI &amp; machine-learning engineer &middot; technical leader &middot; inventor.</p>
       <p class="lead-sub">Agentic LLM systems, production ML classifiers, and the data platforms behind them &mdash; built on two decades of malware, botnet, and threat-intelligence work quoted across hundreds of press interviews and features. The pages below highlight a curated selection.</p>
-      <p class="hero-links"><a href="/adam/about/">Read a short bio &rarr;</a> &middot; <a href="/adam/work/">What I work on &rarr;</a> &middot; <a href="/adam/philosophy/">Philosophy &rarr;</a> &middot; <a href="/adam/chat/">Ask the site &rarr;</a> &middot; <a href="/adam/contact/">Contact &rarr;</a> &middot; <a href="/adam/resume.pdf">Resume (PDF) &darr;</a></p>
+      <p class="hero-links"><a href="/adam/about/">Read a short bio &rarr;</a> &middot; <a href="/adam/work/">What I work on &rarr;</a> &middot; <a href="/adam/philosophy/">Philosophy &rarr;</a> &middot; <a href="/adam/chat/">Ask the site &rarr;</a> &middot; <a href="/adam/contact/">Contact &rarr;</a> &middot; <a href="/adam/resume.pdf">Resume (PDF) &darr;</a> &middot; <a href="/adam/cv.pdf">CV (PDF) &darr;</a></p>
       <div class="hero-tiles">
         <a class="tile tile-pr" href="/adam/pr/">
           <span class="tile-label">Public relations</span>
@@ -281,7 +281,7 @@ def build_about(bio: dict) -> str:
     <section class="card bio-roles">
       <h2>Roles at a glance</h2>
       <p>{roles}</p>
-      <p><a class="more" href="/adam/work/">See what I work on &rarr;</a> &middot; <a class="more" href="/adam/resume.pdf">Download resume (PDF) &darr;</a></p>
+      <p><a class="more" href="/adam/work/">See what I work on &rarr;</a> &middot; <a class="more" href="/adam/resume.pdf">Download resume (PDF) &darr;</a> &middot; <a class="more" href="/adam/cv.pdf">Download CV (PDF) &darr;</a></p>
     </section>
 {looking_html}    <section class="card see-also">
       <h2>Related reading</h2>
@@ -295,7 +295,7 @@ def build_about(bio: dict) -> str:
   "name": "Adam Wosotowsky",
   "url": "https://wosotowsky.org/",
   "jobTitle": "Principal Engineer — AI & Machine Learning",
-  "description": "Principal engineer building AI and machine-learning systems end to end: agentic LLM pipelines, production classifiers, and the data platforms that feed them. Two U.S. patents.",
+  "description": "Principal engineer building AI and machine-learning systems end to end: agentic LLM pipelines, production classifiers, and the data platforms that feed them. Three U.S. patents.",
   "sameAs": [
     "https://www.linkedin.com/in/adamwosotowsky",
     "https://github.com/adamwoz-personal"
