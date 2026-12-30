@@ -4,9 +4,9 @@
   "match_terms": [
     "wosotowsky"
   ],
-  "total_seeds": 41,
-  "verified_count": 40,
-  "trusted_count": 6,
+  "total_seeds": 42,
+  "verified_count": 41,
+  "trusted_count": 7,
   "results": [
     {
       "url": "https://xcelevents.swoogo.com/isf2024attendee/speaker/1079388/adam-wosotowsky",
@@ -92,7 +92,7 @@
       "status": 200,
       "verified": true,
       "trusted": false,
-      "title": "Virtual currency comes with real threats \u2013 East Bay Times",
+      "title": "Virtual currency comes with real threats – East Bay Times",
       "description": "Virtual currency comes with real threats",
       "match_terms_hit": [
         "wosotowsky"
@@ -157,8 +157,8 @@
       "status": 200,
       "verified": true,
       "trusted": false,
-      "title": "Intel Security\u2019s \u201cMcAfee Labs 2017 Threats Predictions Report\u201d: Predictions Include Ransomware, \u201cDronejackings,\u201d Sophisticated Hardware & Firmware Attacks, Attacks on \u201cSmart Home\u201d IoT Devices \u2013 Photoxels",
-      "description": "The following video presents Securing Tomorrow. Today: Security Pro, Did You Know? (Episode 10): Brandie Claborn interviews Candace Worley The 2017 threats predictions include the following: Ransom\u2026",
+      "title": "Intel Security’s “McAfee Labs 2017 Threats Predictions Report”: Predictions Include Ransomware, “Dronejackings,” Sophisticated Hardware & Firmware Attacks, Attacks on “Smart Home” IoT Devices – Photoxels",
+      "description": "The following video presents Securing Tomorrow. Today: Security Pro, Did You Know? (Episode 10): Brandie Claborn interviews Candace Worley The 2017 threats predictions include the following: Ransom…",
       "match_terms_hit": [
         "wosotowsky"
       ],
@@ -249,7 +249,7 @@
       "verified": true,
       "trusted": false,
       "title": "Huge DDoS Attack a New Approach - ISSSource",
-      "description": "A distributed denial-of-service (DDoS) attack using a technique known as DNS reflection has resulted in what security experts are calling the largest DDoS attack to date, which generated traffic volumes of 300G bps, or about three times larger than any known previous attacks. The DDoS attack on Internet blacklist maintainer Spamhaus topped 300G bps, powered [\u2026]",
+      "description": "A distributed denial-of-service (DDoS) attack using a technique known as DNS reflection has resulted in what security experts are calling the largest DDoS attack to date, which generated traffic volumes of 300G bps, or about three times larger than any known previous attacks. The DDoS attack on Internet blacklist maintainer Spamhaus topped 300G bps, powered […]",
       "match_terms_hit": [
         "wosotowsky"
       ],
@@ -288,7 +288,7 @@
       "verified": true,
       "trusted": false,
       "title": "Global Spam Drops by a Third After Rustock Botnet Gets Crushed, Symantec Says - SecurityWeek",
-      "description": "The Rustock Botnet was sending as many as 13.82 Billion spam emails each day before being taken down early this month by an effort headed by Microsoft in cooperation with authorities and the legal system. According to Symantec\u2019s March 2011 MessageLabs Intelligence Report, the Rustock botnet had been responsible for an average of 28.5% of global spam sent from all botnets in March.",
+      "description": "The Rustock Botnet was sending as many as 13.82 Billion spam emails each day before being taken down early this month by an effort headed by Microsoft in cooperation with authorities and the legal system. According to Symantec’s March 2011 MessageLabs Intelligence Report, the Rustock botnet had been responsible for an average of 28.5% of global spam sent from all botnets in March.",
       "match_terms_hit": [
         "wosotowsky"
       ],
@@ -339,7 +339,7 @@
       "status": 200,
       "verified": true,
       "trusted": false,
-      "title": "Sen. Whitehouse says criminals can hack into home computers and spy on victims through video cameras \u2013 PolitiFact",
+      "title": "Sen. Whitehouse says criminals can hack into home computers and spy on victims through video cameras – PolitiFact",
       "description": "\"Some criminals have learned how to spy on Americans, hacking into our home computers and looking out through the video camera attached to the screen.\"",
       "match_terms_hit": [
         "wosotowsky"
@@ -403,7 +403,7 @@
       "verified": true,
       "trusted": false,
       "title": "Now on Pinterest: Scams - The New York Times",
-      "description": "It wasn\u2019t long before scammers and phishers found their way onto Pinterest, the growing social-network site.",
+      "description": "It wasn’t long before scammers and phishers found their way onto Pinterest, the growing social-network site.",
       "match_terms_hit": [
         "wosotowsky"
       ],
@@ -415,7 +415,7 @@
       "status": 200,
       "verified": true,
       "trusted": false,
-      "title": "Botnets \u2013 Structural analysis, functional principle and general overview | Computer Science Blog @ HdM Stuttgart",
+      "title": "Botnets – Structural analysis, functional principle and general overview | Computer Science Blog @ HdM Stuttgart",
       "description": "This paper provides an overview on the most important types of botnets in terms of network topology, functional principle as well as a short definition on the subject matter. By exploring the motivation of botnet operators, the reader will gain more insight into business models and course of actions of key players in the field.",
       "match_terms_hit": [
         "wosotowsky"
@@ -441,7 +441,7 @@
       "status": 200,
       "verified": true,
       "trusted": false,
-      "title": "Malware Hits Kaiser\u00e2\u20ac\u2122s Research Data - DataBreachToday",
+      "title": "Malware Hits Kaiserâ€™s Research Data - DataBreachToday",
       "description": "The recent discovery of malware on a server storing health data used for research has prompted Kaiser Permanente to contact 5,100 patients about a potential privacy",
       "match_terms_hit": [
         "wosotowsky"
@@ -465,6 +465,17 @@
       "url": "https://ieeexplore.ieee.org/document/9003003/",
       "domain": "ieeexplore.ieee.org",
       "status": 202,
+      "verified": true,
+      "trusted": true,
+      "title": "",
+      "description": "",
+      "match_terms_hit": [],
+      "content_type": "text/html"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s40747-022-00838-y",
+      "domain": "link.springer.com",
+      "status": 200,
       "verified": true,
       "trusted": true,
       "title": "",

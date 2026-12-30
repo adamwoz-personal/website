@@ -86,7 +86,7 @@ def make_og_card(width: int = 1200, height: int = 630) -> Image.Image:
     tagline2 = "Two decades of malware, botnet, and threat-intelligence work."
     draw.text((x0, 310), tagline2, fill=(200, 210, 224), font=tagline_font)
 
-    tagline3 = "Two U.S. patents. Hundreds of press interviews."
+    tagline3 = "Three U.S. patents. Hundreds of press interviews."
     draw.text((x0, 360), tagline3, fill=(200, 210, 224), font=tagline_font)
 
     draw.text((x0, band_top + 40), "wosotowsky.org/adam", fill=GT_GOLD_BRIGHT, font=domain_font)

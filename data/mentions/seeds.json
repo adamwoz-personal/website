@@ -1,6 +1,8 @@
 {
   "description": "Seed URLs for Adam Wosotowsky media / PR mentions. URLs in 'seeds' are fetched and only published if the fetched HTML/PDF contains a match_term. URLs in 'trusted' are always published; use this for real pages that bot-block scrapers (IEEE, ResearchGate, Justia, ChabAD, Times of Malta, etc.). Add new interviews/features by appending to the appropriate list.",
-  "match_terms": ["wosotowsky"],
+  "match_terms": [
+    "wosotowsky"
+  ],
   "seeds": [
     "https://xcelevents.swoogo.com/isf2024attendee/speaker/1079388/adam-wosotowsky",
     "https://xcelevents.swoogo.com/isf2024attendee/session/1904366/threat-mapping-in-texas-%EF%BF%BD-mobile-threat-landscape-2024",
@@ -41,6 +43,7 @@
   "trusted": [
     "https://patents.justia.com/inventor/adam-wosotowsky",
     "https://ieeexplore.ieee.org/document/9003003/",
+    "https://link.springer.com/article/10.1007/s40747-022-00838-y",
     "https://www.semanticscholar.org/paper/The-Current-State-of-Research-on-Reputation-of-Xu-Huang/1190994cfa13dc91058c78ff48da252f9af5e28d",
     "https://www.chabad.org/news/article_cdo/aid/1008771/jewish/Security-Report-Details-Brand-Theft.htm",
     "https://timesofmalta.com/article/Stuxnet-like-virus-points-to-new-round-of-cyber-war.391046",
@@ -48,16 +51,14 @@
   ],
   "titles": {
     "https://patents.justia.com/inventor/adam-wosotowsky": "Adam Wosotowsky - Inventions, Patents and Patent Applications",
-    "https://ieeexplore.ieee.org/document/9003003/": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (IEEE)",
+    "https://ieeexplore.ieee.org/document/9003003/": "Detect Malicious IP Addresses using Cross-Protocol Analysis (IEEE SSCI 2019)",
     "https://www.semanticscholar.org/paper/The-Current-State-of-Research-on-Reputation-of-Xu-Huang/1190994cfa13dc91058c78ff48da252f9af5e28d": "The Current State of Research on Reputation of Malicious IPs",
     "https://www.chabad.org/news/article_cdo/aid/1008771/jewish/Security-Report-Details-Brand-Theft.htm": "Security Report Details Brand Theft",
     "https://timesofmalta.com/article/Stuxnet-like-virus-points-to-new-round-of-cyber-war.391046": "Stuxnet-like virus points to new round of cyber war",
     "https://www.researchgate.net/publication/363556120_Graph_neural_networks_and_cross-protocol_analysis_for_detecting_malicious_IP_addresses": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (ResearchGate)",
     "https://www.slideshare.net/slideshow/2010q1-threats-report/4148175": "McAfee Threats Report - Q1 2010",
     "https://www.botnets.fr/images/b/b5/Wp-new-era-of-botnets.pdf": "White Paper: The New Era of Botnets",
-    "https://www.milanconsult.de/wp-content/uploads/2022/09/Zimperium_Global_Mobile_Threat_Report_2022.pdf": "Zimperium Global Mobile Threat Report 2022"
+    "https://www.milanconsult.de/wp-content/uploads/2022/09/Zimperium_Global_Mobile_Threat_Report_2022.pdf": "Zimperium Global Mobile Threat Report 2022",
+    "https://link.springer.com/article/10.1007/s40747-022-00838-y": "Graph neural networks and cross-protocol analysis for detecting malicious IP addresses (Complex & Intelligent Systems, 2023)"
   }
 }
-
-
-
