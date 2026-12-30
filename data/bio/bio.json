@@ -209,7 +209,7 @@
       {
         "heading": "M3AAWG — Messaging, Malware and Mobile Anti-Abuse Working Group",
         "body": [
-          "M3AAWG is the venue I've contributed to most consistently, starting with my first meeting in 2008. Over multiple sessions, mostly at the San Francisco general meetings, I've presented on email-related threat intelligence, telemetry design, and how to combine third-party data with in-house feeds so that machine-learning classifiers and reputation systems make the most of every signal. I've sat on numerous M3AAWG panels, most recently at the 65th General Meeting in Charlotte, North Carolina, in October 2025. I've also served on the M3AAWG GDPR working group.",
+          "M3AAWG is the venue I've contributed to most consistently, starting with my first meeting in 2008. Over multiple sessions, many of them at the San Francisco general meetings and others in Montréal and at other North American meetings, I've presented on email-related threat intelligence, telemetry design, and how to combine third-party data with in-house feeds so that machine-learning classifiers and reputation systems make the most of every signal. I've sat on numerous M3AAWG panels, most recently at the 65th General Meeting in Charlotte, North Carolina, in October 2025. I've also served on the M3AAWG GDPR working group.",
           "The M3AAWG audience is other practitioners &mdash; ISPs, mailbox providers, security vendors, and law enforcement liaisons &mdash; which makes it a good forum for technical detail rather than product talks."
         ]
       },
